@@ -70,7 +70,7 @@ Before starting, you should have already made some kind of electronic project pr
 <h1>Schematic</h1>
 <img width="781" height="489" alt="Screenshot 2026-09-01 at 12 18 42 PM" src="https://github.com/user-attachments/assets/9c151edd-c996-4d7d-88f3-e99ec2bb097b" />
 
-<PCB>
+<h1>PCB</h1>
 <img width="697" height="619" alt="Screenshot 2026-09-01 at 12 19 13 PM" src="https://github.com/user-attachments/assets/731080f0-56e3-42e8-a729-d18db2552c62" />
 <img width="718" height="523" alt="Screenshot 2026-09-01 at 12 19 52 PM" src="https://github.com/user-attachments/assets/d003cbd7-0e88-4ff0-929a-9da6e15d31fd" />
 <img width="689" height="604" alt="Screenshot 2026-09-01 at 12 19 33 PM" src="https://github.com/user-attachments/assets/57204159-df68-4dba-b66e-cddc072c63d5" />
