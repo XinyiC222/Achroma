@@ -4,6 +4,14 @@ Achroma is a wireless reversible split keyboard with 36 keys that is powered by 
 
 <img width="1041" height="353" alt="Screenshot 2026-08-30 at 11 53 14 AM" src="https://github.com/user-attachments/assets/326148d5-1d46-4c0e-b277-6b07cf525208" />
 <img width="432" height="392" alt="Screenshot 2026-08-30 at 11 56 21 AM" src="https://github.com/user-attachments/assets/f6918ed5-c05c-42d6-a021-438333500752" /> (MX version)
+
+<img width="1280" height="960" alt="IMG_4141 Large" src="https://github.com/user-attachments/assets/c8c3afc1-5a60-4043-aa8c-c575511eb11d" />
+<img width="1280" height="960" alt="IMG_4137 Large" src="https://github.com/user-attachments/assets/032fe33f-7f71-402c-906b-df5012d2df52" />
+<img width="1280" height="960" alt="IMG_4142 Large" src="https://github.com/user-attachments/assets/0b067e80-e569-41fb-85f1-435e248a6ca5" />
+<img width="1280" height="960" alt="IMG_4133 Large" src="https://github.com/user-attachments/assets/c5c5ab03-890e-4b5f-b6cc-ebee015fa1ca" />
+<img width="1280" height="960" alt="IMG_4135 Large" src="https://github.com/user-attachments/assets/56befa4f-ac91-4845-b7a8-8f2f53a212f4" />
+
+
 <h1>Keymap</h1>
 <img width="803" height="335" alt="Screenshot 2026-08-30 at 11 53 38 AM" src="https://github.com/user-attachments/assets/8e78507b-a0ae-4c13-b57d-9d2fc4faf985" />
 <img width="804" height="344" alt="Screenshot 2026-08-30 at 11 53 43 AM" src="https://github.com/user-attachments/assets/fac5e366-53a6-465a-bbdf-8586f3a8b3a3" />
