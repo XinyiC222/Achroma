@@ -1,8 +1,7 @@
-# Achroma WORK IN PROGRESS
+# Achroma
 
-Achroma is a wireless reversible split keyboard with 36 keys that is powered by ZMK. It uses a nine!nano v2 replica from aliexpress. There are two versions of Achroma, the Choc/Choc_v2 compatible one, and the MX compatible one! This is still a work in progress. Theres only a case for the MX version. But there are two different pcb designs based on which one you want to use. Here is the ZMK source files: https://github.com/XinyiC222/zmk-achroma-config I made this after seeing countless split keyboard builds that people where making online and I wanted to join in on the fun! To use it you just have to turn on the on/off button that is connected to the battery. The pcb is designed in kicad and the case is modeled in Fusion360.
+Achroma is a wireless reversible split keyboard with 36 keys that is powered by ZMK. It uses a nine!nano v2 replica from aliexpress. There are two versions of Achroma, the Choc/Choc_v2 compatible one, and the MX compatible one! This is still a work in progress. Theres only a case for the MX version. But there are two different pcb designs based on which one you want to use. Here is the ZMK source files: https://github.com/XinyiC222/zmk-achroma-config. I made this after seeing countless split keyboard builds that people where making online and I wanted to join in on the fun! To use it you just have to turn on both the battery switches at the same time(click the reset button next to it at the same time if they're not recognizing each other). The pcb is designed in kicad and the case is modeled in Fusion360. For my build, I made the MX version(the most updated). If you would like to make your own follow my mini guide below! I suggest making the MX version since that is the version that has been tested. Feel free to try out the Choc version if that suits your preferences. Thank you in advance for noticing my work!
 
-<img width="1041" height="353" alt="Screenshot 2026-08-30 at 11 53 14 AM" src="https://github.com/user-attachments/assets/326148d5-1d46-4c0e-b277-6b07cf525208" />
 <img width="432" height="392" alt="Screenshot 2026-08-30 at 11 56 21 AM" src="https://github.com/user-attachments/assets/f6918ed5-c05c-42d6-a021-438333500752" /> (MX version)
 
 <img width="1280" height="960" alt="IMG_4141 Large" src="https://github.com/user-attachments/assets/c8c3afc1-5a60-4043-aa8c-c575511eb11d" />
@@ -10,6 +9,10 @@ Achroma is a wireless reversible split keyboard with 36 keys that is powered by 
 <img width="1280" height="960" alt="IMG_4142 Large" src="https://github.com/user-attachments/assets/0b067e80-e569-41fb-85f1-435e248a6ca5" />
 <img width="1280" height="960" alt="IMG_4133 Large" src="https://github.com/user-attachments/assets/c5c5ab03-890e-4b5f-b6cc-ebee015fa1ca" />
 <img width="1280" height="960" alt="IMG_4135 Large" src="https://github.com/user-attachments/assets/56befa4f-ac91-4845-b7a8-8f2f53a212f4" />
+<img width="4032" height="3024" alt="IMG_4194" src="https://github.com/user-attachments/assets/821febaf-5923-488b-af7d-49c53dbba826" />
+<img width="4032" height="3024" alt="IMG_4191" src="https://github.com/user-attachments/assets/dee06ce6-e256-4ef8-9f28-ada3a25035dc" />
+
+
 
 
 <h1>Keymap</h1>
@@ -40,11 +43,11 @@ https://nickcoutsos.github.io/keymap-editor/
 
 https://github.com/adamws/kicad-kbplacer
 
-Fusion360
+[Fusion360](https://www.autodesk.com/products/fusion-360/overview?mktvar002=5022374%7CSEM%7C16456115465%7C%7C&utm_source=GGL&utm_medium=SEM&utm_campaign=GGL_D-M_Fusion-360_AMER_US_eComm_SEM_BR_NEW_EX_0064_5022374_PerformanceMax-Fusion&utm_id=5022374&utm_term=&mktvar002=5022374%7CSEM%7C16456115465%7C6443607811%7C&utm_source=GGL&utm_medium=SEM&utm_campaign=GGL_D-M_All-Products_AMER_US_eComm_SEM_BR_NEW_EX_0064_5022374_PerformanceMax&utm_term=&gad_source=1&gad_campaignid=16456117136&gbraid=0AAAAADx7pE1vLZ3bsPLsek03yCy9aDfwG&gclid=CjwKCAiA9NLZBhBGEiwAQgKKcpYOnDNc2dwCmHXNPpYOW3eZhMLDYLMm_LhdfyARLaqtAsQ2qA28whoCmT0QAvD_BwE)
 
-Kicad
+[Kicad](https://www.kicad.org/download/)
 
-<h1>Mini Guide/ My Process (Work in progress)</h1>
+<h1>Mini Guide/ My Process</h1>
 
 Before starting, you should have already made some kind of electronic project prior to this. It would come off easier if you've designed a pcb before. Reading guides you find online can be super helpful. there are many resources that I didn't link but anything online is helpful. 
 
@@ -59,8 +62,9 @@ Before starting, you should have already made some kind of electronic project pr
 
 8. I looked for components in aliexpress
 9. Then I started reading through how to set up ZMK and made the firmware using github actions.
-10. After you assemble the pcb and have printed the case out, use a M2 heat insert on all the holes in the case(5 total). Then place the pcb on top and use a M2 screw to tighten it in place.
-11. Once you've build the physical item, flash the firmware into the devices. You can learn more about it in the ZMK docs. If you'll like to use the firmware provided, please head to the Firmware folder to download what i have for both the left and the right side.
+10. After receiving your own version of the pcb, start soldering the components together. One thing to remember is that the right side of the keyboard has thier microcontroller flipped(upside down). 
+11. After you assemble the pcb and have printed the case out, use a M2 heat insert on all the holes in the case(4 total). Then place the pcb on top and use a M2 screw to tighten it in place.
+12. Once you've build the physical item, flash the firmware into the devices. You can learn more about it in the [ZMK docs](https://zmk.dev/docs/features/split-keyboards). If you'll like to use the firmware provided, please head to the Firmware folder to download what I have for both the left and the right side. If you would like make your own mapping, you may use [this](https://nickcoutsos.github.io/keymap-editor/) editor to update it.(upload the .json file in Project Files as a custom keyboard and copy the .keymap into it)
 <img width="438" height="331" alt="Screenshot 2026-08-30 at 11 56 32 AM" src="https://github.com/user-attachments/assets/852533ed-ffd5-4c57-a3a8-59d902e629e9" />
 
 <h1>Schematic</h1>
