@@ -2,6 +2,10 @@
 
 Achroma is a wireless reversible split keyboard with 36 keys that is powered by ZMK. It uses a nine!nano v2 replica from aliexpress. There are two versions of Achroma, the Choc/Choc_v2 compatible one, and the MX compatible one! This is still a work in progress. Theres only a case for the MX version. But there are two different pcb designs based on which one you want to use. Here is the ZMK source files: https://github.com/XinyiC222/zmk-achroma-config. I made this after seeing countless split keyboard builds that people where making online and I wanted to join in on the fun! To use it you just have to turn on both the battery switches at the same time(click the reset button next to it at the same time if they're not recognizing each other). The pcb is designed in kicad and the case is modeled in Fusion360. For my build, I made the MX version(the most updated). If you would like to make your own follow my mini guide below! I suggest making the MX version since that is the version that has been tested. Feel free to try out the Choc version if that suits your preferences. Thank you in advance for noticing my work!
 
+<h2>DEMO!</h2>
+I'm still getting used to the mapping but here is a video of me testing the keyboard out.
+https://youtu.be/5gmmvx37Jx8
+
 <img width="432" height="392" alt="Screenshot 2026-08-30 at 11 56 21 AM" src="https://github.com/user-attachments/assets/f6918ed5-c05c-42d6-a021-438333500752" /> (MX version)
 
 <img width="1280" height="960" alt="IMG_4141 Large" src="https://github.com/user-attachments/assets/c8c3afc1-5a60-4043-aa8c-c575511eb11d" />
